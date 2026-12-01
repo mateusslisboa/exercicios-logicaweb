@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exercícios de Lógica de Programação</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        <h1>Práticas de Lógica e Manipulação do DOM</h1>
+        <p class="subtitulo">Algoritmos interativos desenvolvidos com JavaScript puro.</p>
+
+        <!-- Exercício 1: Calculadora de Média Acadêmica -->
+        <section class="card">
+            <h2>1. Calculadora de Média e Situação</h2>
+            <div class="inputs">
+                <input type="number" id="nota1" placeholder="Nota 1 (0 a 10)" min="0" max="10" step="0.1">
+                <input type="number" id="nota2" placeholder="Nota 2 (0 a 10)" min="0" max="10" step="0.1">
+                <button type="button" id="btn-media">Calcular Média</button>
+            </div>
+            <p id="resultado-media" class="resultado"></p>
+        </section>
+
+        <!-- Exercício 2: Gerador de Tabuada -->
+        <section class="card">
+            <h2>2. Gerador de Tabuada (Laço de Repetição)</h2>
+            <div class="inputs">
+                <input type="number" id="num-tabuada" placeholder="Digite um número inteiro">
+                <button type="button" id="btn-tabuada">Gerar Tabuada</button>
+            </div>
+            <ul id="lista-tabuada" class="lista"></ul>
+        </section>
+
+        <!-- Exercício 3: Verificador de Número Primo -->
+        <section class="card">
+            <h2>3. Verificador de Número Primo</h2>
+            <div class="inputs">
+                <input type="number" id="num-primo" placeholder="Digite um número maior que 1">
+                <button type="button" id="btn-primo">Verificar</button>
+            </div>
+            <p id="resultado-primo" class="resultado"></p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
